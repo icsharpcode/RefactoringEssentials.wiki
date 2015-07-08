@@ -1,0 +1,3 @@
+Please see [Troubleshooting Extensions with the Activity Log](http://blogs.msdn.com/b/visualstudio/archive/2010/02/24/troubleshooting-with-the-activity-log.aspx) on how to start Visual Studio with the activity log enabled. The blog posts specifies where to find the ActivityLog.xml, and how to obtain data from it. 
+
+Please provide us with the log data when opening an issue, as it will make pinpointing the issue so much easier.

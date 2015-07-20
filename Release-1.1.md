@@ -4,7 +4,7 @@ This version is built for Visual Studio 2015 RTM.
 
 ## What's New in C# #
 
-* Several bugfixes and improvements in existing analyzers/refactorings: https://github.com/icsharpcode/RefactoringEssentials/milestones/1.1
+* Several bugfixes and improvements in existing analyzers/refactorings: https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A1.1+is%3Aclosed
 
 ## What's New in VB
 

@@ -6,4 +6,4 @@ Welcome to the Refactoring Essentials wiki!
 
 # Releases
 
-* [[1.1|Release 1.1]] 
+* [[Version 1.1, 7/21/2015|Release 1.1]] 

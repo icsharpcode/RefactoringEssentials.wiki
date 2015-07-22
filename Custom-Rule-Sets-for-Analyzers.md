@@ -1,4 +1,4 @@
-Whether you are using the VSIX or the NuGet, you can configure which analyzer should be active, and what action it effects. The simplest way is to go to the References / Open Active Rule Set context menu command:
+Whether you are using the VSIX or the NuGet, you can configure which analyzer should be active, and what action it effects. The simplest way is to go to the References / Open Active Rule Set context menu command (don't be deterred when the Analyzers node is empty):
 
 ![Open Active Rule Set](images/ruleset_openactiveruleset.png)
 

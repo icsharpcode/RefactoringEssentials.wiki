@@ -3,6 +3,7 @@ Welcome to the Refactoring Essentials wiki!
 # Tips & Tricks
 
 * [[Custom Rule Sets for Analyzers|Custom Rule Sets for Analyzers]] 
+* [[Providing error logs for crashes|... encountered an error and has been disabled]]
 
 # Releases
 

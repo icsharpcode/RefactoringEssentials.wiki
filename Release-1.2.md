@@ -10,6 +10,6 @@ This version is built for Visual Studio 2015 RTM.
 
 New refactorings:
 
-* "Invert If" (InvertIfCodeRefactoringProvider) - contributed by @ehasis
+* "Invert If" (InvertIfCodeRefactoringProvider) - contributed by [@ehasis](https://github.com/ehasis)
 
 ![InvertIfCodeRefactoring](images/InvertIfCodeRefactoring.png)

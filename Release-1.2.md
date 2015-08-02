@@ -1,4 +1,4 @@
-# Version 1.2, mm/dd/2015
+# Version 1.2, 8/2/2015
 
 This version is built for Visual Studio 2015 RTM.
 

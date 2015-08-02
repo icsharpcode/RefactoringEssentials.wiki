@@ -7,5 +7,6 @@ Welcome to the Refactoring Essentials wiki!
 
 # Releases
 
-* [[Version 1.1, 7/21/2015|Release 1.1]] 
 * [[Version 1.2, 8/2/2015|Release 1.2]] 
+* [[Version 1.1, 7/21/2015|Release 1.1]] 
+* Prior release notes can be found on the [Web site's changelog](http://vsrefactoringessentials.com/Changelog)

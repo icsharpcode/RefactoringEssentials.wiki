@@ -1,6 +1,6 @@
 # Version 1.2, 8/2/2015
 
-This version is built for Visual Studio 2015 RTM.
+Support for project.json-based projects [via pull request](https://github.com/icsharpcode/RefactoringEssentials/pull/53)
 
 ## What's New in C# #
 

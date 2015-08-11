@@ -10,4 +10,4 @@
 
 Improvement of "Check dictionary key value" refactoring:
 
-![CheckDictionaryKeyValueCodeRefactoring](images/CheckDictionaryKeyValueCodeRefactoring.png)
+![CheckDictionaryKeyValueCodeRefactoring](images/CheckDictionaryKeyValueCodeRefactoring_VB.png)

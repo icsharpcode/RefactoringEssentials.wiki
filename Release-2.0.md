@@ -1,4 +1,4 @@
-# Coming in next version...
+# Version 2.0
 
 ## What's New in C# #
 

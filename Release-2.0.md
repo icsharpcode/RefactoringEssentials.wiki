@@ -58,13 +58,38 @@ New analyzers - ported by [@Kavignon](https://github.com/Kavignon)
 
 New refactorings:
 
+* "Check if parameter is Nothing":
+
+![CheckIfParameterIsNothingCodeRefactoringProvider](images/CheckIfParameterIsNothingCodeRefactoringProvider_VB.png)
+
 * "Compute constant value":
 
 ![ComputeConstantValueCodeRefactoring](images/ComputeConstantValueCodeRefactoring_VB.png)
 
+* "Convert dec to hex.":
+
+![ConvertDecToHexCodeRefactoringProvider](images/ConvertDecToHexCodeRefactoringProvider_VB.png)
+
+* "Convert hex to dec.":
+
+![ConvertHexToDecCodeRefactoringProvider](images/ConvertHexToDecCodeRefactoringProvider_VB.png)
+
+* "Convert 'If' to 'Select Case'":
+
+![ConvertIfStatementToSelectCaseStatementCodeRefactoringProvider](images/ConvertIfStatementToSelectCaseStatementCodeRefactoringProvider_VB.png)
+
+* "Convert 'Select Case' to 'If'":
+
+![ConvertSelectCaseToIfCodeRefactoringProvider](images/ConvertSelectCaseToIfCodeRefactoringProvider_VB.png)
+
 * "Convert cast to 'TryCast'":
 
 ![ReplaceDirectCastWithSafeCastCodeRefactoring](images/ReplaceDirectCastWithSafeCastCodeRefactoring_VB.png)
+
+* "Convert 'TryCast' to cast":
+
+![ReplaceSafeCastWithDirectCastCodeRefactoringProvider](images/ReplaceSafeCastWithDirectCastCodeRefactoringProvider_VB.png)
+
 
 Improvement of "Check dictionary key value" refactoring:
 

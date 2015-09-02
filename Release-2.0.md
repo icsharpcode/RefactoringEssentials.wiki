@@ -4,8 +4,6 @@ Bugfixes and improvements in existing analyzers/refactorings in this release: [s
 
 ## What's New in C# #
 
-Several bugfixes and improvements in existing analyzers/refactorings [list](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A2.0+is%3Aclosed) 
-
 New refactorings - thanks to [@Novakov](https://github.com/Novakov)
 
 * "Put inside 'using'"

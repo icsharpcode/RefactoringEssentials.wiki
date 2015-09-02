@@ -56,6 +56,14 @@
 
 New refactorings:
 
-* Improvement of "Check dictionary key value" refactoring:
+* "Compute constant value":
+
+![ComputeConstantValueCodeRefactoring](images/ComputeConstantValueCodeRefactoring_VB.png)
+
+* "Convert cast to 'TryCast'":
+
+![ReplaceDirectCastWithSafeCastCodeRefactoring](images/ReplaceDirectCastWithSafeCastCodeRefactoring_VB.png)
+
+Improvement of "Check dictionary key value" refactoring:
 
 ![CheckDictionaryKeyValueCodeRefactoring](images/CheckDictionaryKeyValueCodeRefactoring_VB.png)

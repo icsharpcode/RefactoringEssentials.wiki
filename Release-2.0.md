@@ -51,10 +51,6 @@ New analyzers - ported by [@Kavignon](https://github.com/Kavignon)
 
 ![RedundantCheckBeforeAssignmentAnalyzer](images/RedundantCheckBeforeAssignmentAnalyzer.png)
 
-* "Convert 'if...return' to 'return'"
-
-![RewriteIfReturnToReturnAnalyzer](images/RewriteIfReturnToReturnAnalyzer.png)
-
 ## What's New in VB
 
 New refactorings:

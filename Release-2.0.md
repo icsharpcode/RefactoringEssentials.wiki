@@ -1,6 +1,7 @@
 # Version 2.0, coming soon...
 
-Bugfixes and improvements in existing analyzers/refactorings in this release: [see list](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A2.0+is%3Aclosed) 
+* Bugfixes and improvements in existing analyzers/refactorings in this release: [see list](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A2.0+is%3Aclosed)
+* Consolidation of some redundancies between analyzers and refactorings (example: *RewriteIfReturnToReturnAnalyzer* vs. *ConvertIfStatementToReturnStatementAction*)
 
 ## What's New in C# #
 

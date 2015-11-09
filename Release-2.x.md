@@ -8,13 +8,13 @@ New analyzers:
 
 * "Use 'string.IsNullOrEmpty(...)'" - thanks to [@cstick](https://github.com/cstick)
 
-![CreateOverloadWithoutParameterCodeRefactoring](images/CreateOverloadWithoutParameterCodeRefactoring.png)
+![ReplaceWithStringIsNullOrEmptyAnalyzer](images/ReplaceWithStringIsNullOrEmptyAnalyzer.png)
 
 New refactorings:
 
 * "Create overload without parameter"
 
-![CreateOverloadWithoutParameterCodeRefactoring](images/ReplaceWithStringIsNullOrEmptyAnalyzer.png)
+![CreateOverloadWithoutParameterCodeRefactoring](images/CreateOverloadWithoutParameterCodeRefactoring.png)
 
 ## What's New in VB #
 

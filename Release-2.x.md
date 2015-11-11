@@ -23,3 +23,7 @@ New refactorings:
 * "Create overload without parameter"
 
 ![CreateOverloadWithoutParameterCodeRefactoring](images/CreateOverloadWithoutParameterCodeRefactoring_VB.png)
+
+* "Invert logical expression"
+
+![InvertLogicalExpressionCodeRefactoring](images/InvertLogicalExpressionCodeRefactoring_VB.png)

@@ -16,6 +16,10 @@ New refactorings:
 
 ![CreateOverloadWithoutParameterCodeRefactoring](images/CreateOverloadWithoutParameterCodeRefactoring.png)
 
+* "Add contract requiring parameter must not be null"
+
+![ContractRequiresNotNullCodeRefactoring](images/ContractRequiresNotNullCodeRefactoring.png)
+
 ## What's New in VB #
 
 New refactorings:

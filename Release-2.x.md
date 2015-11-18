@@ -16,7 +16,7 @@ New refactorings:
 
 ![CreateOverloadWithoutParameterCodeRefactoring](images/CreateOverloadWithoutParameterCodeRefactoring.png)
 
-* "Add contract requiring parameter must not be null"
+* "Add contract requiring parameter must not be null" - thanks to [@ceddlyburge](https://github.com/ceddlyburge)
 
 ![ContractRequiresNotNullCodeRefactoring](images/ContractRequiresNotNullCodeRefactoring.png)
 

@@ -1,6 +1,6 @@
-# Version 2.x
+# Version 3.0
 
-Bugfixes and improvements in existing analyzers/refactorings in this release: [see list](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A2.x+is%3Aclosed)
+Bugfixes and improvements in existing analyzers/refactorings in this release: [see list](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A3.0+is%3Aclosed)
 
 ## What's New in C# #
 

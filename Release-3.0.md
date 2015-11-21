@@ -1,4 +1,4 @@
-# Version 3.0
+# Version 3.0 (upcoming)
 
 **!!! This release will only be compatible with Visual Studio 2015 Update 1 !!!**
 

@@ -22,6 +22,10 @@ New refactorings:
 
 ![ContractRequiresNotNullCodeRefactoring](images/ContractRequiresNotNullCodeRefactoring.png)
 
+* "Add null check"
+
+![AddNullCheckCodeRefactoring](images/AddNullCheckCodeRefactoring.png)
+
 ## What's New in VB #
 
 New refactorings:

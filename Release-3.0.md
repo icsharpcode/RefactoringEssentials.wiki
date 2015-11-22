@@ -6,29 +6,33 @@ Bugfixes and improvements in existing analyzers/refactorings in this release: [s
 
 ## What's New in C# #
 
-New analyzers:
+### New analyzers:
 
 * "Use 'string.IsNullOrEmpty(...)'" - thanks to [@cstick](https://github.com/cstick)
 
 ![ReplaceWithStringIsNullOrEmptyAnalyzer](images/ReplaceWithStringIsNullOrEmptyAnalyzer.png)
 
-New refactorings:
+### New refactorings:
 
 * "Create overload without parameter"
 
 ![CreateOverloadWithoutParameterCodeRefactoring](images/CreateOverloadWithoutParameterCodeRefactoring.png)
 
-* "Add contract requiring parameter must not be null" - thanks to [@ceddlyburge](https://github.com/ceddlyburge)
-
-![ContractRequiresNotNullCodeRefactoring](images/ContractRequiresNotNullCodeRefactoring.png)
-
 * "Add null check"
 
 ![AddNullCheckCodeRefactoring](images/AddNullCheckCodeRefactoring.png)
 
+* "Add contract requiring parameter must not be null" - thanks to [@ceddlyburge](https://github.com/ceddlyburge)
+
+![ContractRequiresNotNullCodeRefactoring](images/ContractRequiresNotNullCodeRefactoring.png)
+
+* "Create delegate" - thanks to [@cstick](https://github.com/cstick)
+
+![CreateDelegateAction](images/CreateDelegateAction.png)
+
 ## What's New in VB #
 
-New refactorings:
+### New refactorings:
 
 * "Create overload without parameter"
 

@@ -1,6 +1,6 @@
-# Version 3.0 (upcoming)
+# Version 3.0
 
-**!!! This release will only be compatible with Visual Studio 2015 Update 1 !!!**
+**!!! This release is only compatible with Visual Studio 2015 Update 1 !!!**
 
 Bugfixes and improvements in existing analyzers/refactorings in this release: [see list](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A3.0+is%3Aclosed)
 

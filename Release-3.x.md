@@ -4,14 +4,12 @@ Bugfixes and improvements in existing analyzers/refactorings in this release: [s
 
 ## What's New in C# #
 
-### New analyzers:
-
-
-### New refactorings:
-
-
+-
 
 ## What's New in VB #
 
 ### New refactorings:
 
+* "Add check for Nothing"
+
+![AddCheckForNothingCodeRefactoring](images/AddCheckForNothingCodeRefactoring_VB.png)

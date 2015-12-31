@@ -4,7 +4,11 @@ Bugfixes and improvements in existing analyzers/refactorings in this release: [s
 
 ## What's New in C# #
 
--
+### New analyzers:
+
+* "Add a Contract to specify the return value must not be null"
+
+![ContractEnsuresNotNullReturnCodeRefactoring](images/ContractEnsuresNotNullReturnCodeRefactoring.png)
 
 ## What's New in VB #
 

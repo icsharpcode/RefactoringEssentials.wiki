@@ -6,7 +6,7 @@ Bugfixes and improvements in existing analyzers/refactorings in this release: [s
 
 ### New analyzers:
 
-* "Add a Contract to specify the return value must not be null"
+* "Add a Contract to specify the return value must not be null" - thanks to [@ceddlyburge](https://github.com/ceddlyburge)
 
 ![ContractEnsuresNotNullReturnCodeRefactoring](images/ContractEnsuresNotNullReturnCodeRefactoring.png)
 

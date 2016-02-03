@@ -8,6 +8,7 @@ Bugfixes and improvements in existing analyzers/refactorings in this release:
   * ConvertForeachToForCodeRefactoringProvider
   * SimplifyConditionalTernaryExpressionAnalyzer
   * ReplaceWithOperatorAssignmentCodeRefactoringProvider
+  * ... and some more ...
 * [more ...](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A3.2+is%3Aclosed)
 
 ## What's New in C# #

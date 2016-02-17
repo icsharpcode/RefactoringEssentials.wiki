@@ -8,7 +8,9 @@ If analyzers are all you require, and want to use it on build servers, the NuGet
 
 [Download](https://www.nuget.org/packages/RefactoringEssentials/)
 
-Are you developing addins for other IDEs? Then you want our library DLL NuGet package (currently on myget only)
+Are you developing addins for other IDEs? Then you want our library DLL NuGet package. Feed URL:
+
+[https://www.myget.org/F/icsharpcode/api/v3/index.json](https://www.myget.org/F/icsharpcode/api/v3/index.json)
 
 # Pre-Release
 

@@ -29,6 +29,8 @@ Bugfixes and improvements in existing analyzers/refactorings in this release:
 
 * "Local variable hides member"
 
+![LocalVariableHidesMemberAnalyzer](images/LocalVariableHidesMemberAnalyzer.png)
+
 * "Parameter hides member"
 
 ![ParameterHidesMemberAnalyzer](images/ParameterHidesMemberAnalyzer.png)
@@ -40,11 +42,6 @@ Bugfixes and improvements in existing analyzers/refactorings in this release:
 * "Redundant 'unsafe' statement"
 
 ![RedundantUnsafeContextAnalyzer](images/RedundantUnsafeContextAnalyzer.png)
-
-
-
-
-
 
 * "Member hides static member from outer class"
 

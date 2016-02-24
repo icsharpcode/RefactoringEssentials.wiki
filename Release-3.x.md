@@ -40,3 +40,28 @@ Bugfixes and improvements in existing analyzers/refactorings in this release:
 * "Redundant 'unsafe' statement"
 
 ![RedundantUnsafeContextAnalyzer](images/RedundantUnsafeContextAnalyzer.png)
+
+
+
+
+
+
+* "Member hides static member from outer class"
+
+![MemberHidesStaticFromOuterClassAnalyzer](images/MemberHidesStaticFromOuterClassAnalyzer.png)
+
+* "Initializing field with default value is redundant"
+
+![RedundantDefaultFieldInitializerAnalyzer](images/RedundantDefaultFieldInitializerAnalyzer.png)
+
+* "Redundant empty finally block"
+
+![RedundantEmptyFinallyBlockAnalyzer](images/RedundantEmptyFinallyBlockAnalyzer.png)
+
+* "Static field in generic type"
+
+![StaticFieldOrAutoPropertyInGenericTypeAnalyzer](images/StaticFieldOrAutoPropertyInGenericTypeAnalyzer.png)
+
+* "Type parameter is never used"
+
+![UnusedTypeParameterAnalyzer](images/UnusedTypeParameterAnalyzer.png)

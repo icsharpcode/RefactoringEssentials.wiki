@@ -1,15 +1,17 @@
-# Version 3.x
+# Version 4.0
 
 Bugfixes and improvements in existing analyzers/refactorings in this release:
 
 * Removed "Sort usings" refactoring, since already provided by IDE.
-* [more ...](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A3.x+is%3Aclosed)
+* [more ...](https://github.com/icsharpcode/RefactoringEssentials/issues?q=milestone%3A4.0+is%3Aclosed)
 
 ## What's New in C# #
 
 ### New refactorings:
 
+* "Convert instance method to static"
 
+![ConvertInstanceToStaticMethodCodeRefactoring](images/ConvertInstanceToStaticMethodCodeRefactoring.png)
 
 ### New analyzers:
 
@@ -62,3 +64,10 @@ Bugfixes and improvements in existing analyzers/refactorings in this release:
 * "Type parameter is never used"
 
 ![UnusedTypeParameterAnalyzer](images/UnusedTypeParameterAnalyzer.png)
+
+* "Method with optional parameter is hidden by overload" (MethodOverloadWithOptionalParameterAnalyzer)
+
+* "Parameter name differs in partial method definition" (PartialMethodParameterNameMismatchAnalyzer)
+
+* "'for' loop control variable is never modified" (ForControlVariableIsNeverModifiedAnalyzer)
+

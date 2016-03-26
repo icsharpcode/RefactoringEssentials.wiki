@@ -7,6 +7,10 @@ Bugfixes and improvements in existing analyzers/refactorings in this release:
 
 ## What's New in C# #
 
+### New: C# to VB Converter
+
+![CSharpToVBConverter](images/CSharpToVBConverter.png)
+
 ### New refactorings:
 
 * "Convert instance method to static"

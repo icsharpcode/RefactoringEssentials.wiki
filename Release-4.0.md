@@ -69,9 +69,14 @@ Bugfixes and improvements in existing analyzers/refactorings in this release:
 
 ![UnusedTypeParameterAnalyzer](images/UnusedTypeParameterAnalyzer.png)
 
-* "Method with optional parameter is hidden by overload" (MethodOverloadWithOptionalParameterAnalyzer)
+* "Method with optional parameter is hidden by overload"
 
-* "Parameter name differs in partial method definition" (PartialMethodParameterNameMismatchAnalyzer)
+![MethodOverloadWithOptionalParameterAnalyzer](images/MethodOverloadWithOptionalParameterAnalyzer.png)
 
-* "'for' loop control variable is never modified" (ForControlVariableIsNeverModifiedAnalyzer)
+* "Parameter name differs in partial method definition"
 
+![PartialMethodParameterNameMismatchAnalyzer](images/PartialMethodParameterNameMismatchAnalyzer.png)
+
+* "'for' loop control variable is never modified"
+
+![ForControlVariableIsNeverModifiedAnalyzer](images/ForControlVariableIsNeverModifiedAnalyzer.png)

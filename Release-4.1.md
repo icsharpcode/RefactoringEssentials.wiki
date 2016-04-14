@@ -1,4 +1,4 @@
-# Version 4.1
+# Release 4.1
 
 Bugfixes and improvements in existing analyzers/refactorings in this release:
 

@@ -5,7 +5,7 @@ Since release of Visual Studio 2017 RC we had to separate Refactoring Essentials
 Property | VS 2015 | VS 2017
 --- | --- | ---
 **Release Version** | 4.* | 5.*
-**Feature Differences:** | - | Following analyzers/refactorings have been removed because they are already built-in as StyleCop rules in VS 2017: <br> SuggestUseVarKeywordEvidentAnalyzer + CodeFix <br> ReplaceVarWithExplicitTypeCodeRefactoringProvider <br> ReplaceExplicitTypeWithVarCodeRefactoringProvider
+**Feature Differences:** | - | Following analyzers/refactorings have been removed because they are already built-in as StyleCop rules in VS 2017: <br> - SuggestUseVarKeywordEvidentAnalyzer + CodeFix <br> - ReplaceVarWithExplicitTypeCodeRefactoringProvider <br> - ReplaceExplicitTypeWithVarCodeRefactoringProvider <br> - AddBracesCodeRefactoringProvider
 
 (for more information see https://blogs.msdn.microsoft.com/devfish/2017/02/02/roslyn-analyzer-deltas-for-vs2017-rc3/)
 

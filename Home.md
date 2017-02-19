@@ -7,6 +7,8 @@ Welcome to the Refactoring Essentials wiki!
 
 # Releases
 
+* [[Version 4.8, 02/19/2017|Release 4.8]]
+* [[Version 4.6, 11/26/2016|Release 4.6]]
 * [[Version 4.4, 10/2/2016|Release 4.4]]
 * [[Version 4.2, 6/30/2016|Release 4.2]]
 * [[Version 4.1, 5/14/2016|Release 4.1]]

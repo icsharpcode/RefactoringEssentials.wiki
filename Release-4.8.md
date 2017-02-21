@@ -6,21 +6,21 @@ Other than tons of bug fixes and enhancements, we now offer the following additi
 
 **New Code Refactorings:**
 
-Generate getter
+* Generate getter
 
 ![GenerateGetterAction](images/GenerateGetterAction.png)
 
-Convert loop to Linq expression
+* Convert loop to Linq expression
 
 ![AutoLinqSumAction](images/AutoLinqSumAction.png)
 
-Change access modifier
+* Change access modifier
 
 ![ChangeAccessModifierAction](images/ChangeAccessModifierAction.png)
 
 **New Code Fixes:**
 
-CS0168: The variable 'var' is declared but never used
+* CS0168: The variable 'var' is declared but never used
 
 ![CS0168LocalVariableNotUsedCodeFixProvider](images/CS0168LocalVariableNotUsedCodeFixProvider.png)
 

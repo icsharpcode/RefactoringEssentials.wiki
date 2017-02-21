@@ -4,17 +4,27 @@ This is the first sim-shipped release for version 4.x (Visual Studio 2015 compat
 
 Other than tons of bug fixes and enhancements, we now offer the following additional features:
 
-New Code Refactorings:
+**New Code Refactorings:**
 
- * Generate getter
- * Convert loop to Linq expression
- * Change access modifier
+Generate getter
 
-New Code Fixes:
+![GenerateGetterAction](images/GenerateGetterAction.png)
 
- * CS0168: The variable 'var' is declared but never used
+Convert loop to Linq expression
 
-Notable low-level changes:
+![AutoLinqSumAction](images/AutoLinqSumAction.png)
+
+Change access modifier
+
+![ChangeAccessModifierAction](images/ChangeAccessModifierAction.png)
+
+**New Code Fixes:**
+
+CS0168: The variable 'var' is declared but never used
+
+![CS0168LocalVariableNotUsedCodeFixProvider](images/CS0168LocalVariableNotUsedCodeFixProvider.png)
+
+**Notable low-level changes:**
 
  * xUnit instead of NUnit
  * .ConfigureAwait(false) everywhere

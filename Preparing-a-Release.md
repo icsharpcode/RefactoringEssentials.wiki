@@ -9,10 +9,8 @@ For a version X.Y.Z
 
 Steps to update the version in solution:
 
-1. Update version numbers in ``RefactoringEssentials/RefactoringEssentials.version`` (values "*nuget_version*" and "*full_version*"). 
-1. Update link to release notes in ``RefactoringEssentials/RefactoringEssentials.version`` (value "*release_notes_link*"). 
-1. ~~Update release notes in NuSpec template file ``RefactoringEssentials/RefactoringEssentials.tt``.~~
-1. Regenerate all template output. In Visual Studio: *Build -> Transform All T4 Templates*
+1. Open ``UpdateVersion.2017.ps1`` in solution's root directory and update version number in **$version** and release notes link in **$releaseNotesLink** variables. 
+1. Save and run ``UpdateVersion.2017.ps1`` with solution's root directory as the working directory.
 1. Rebuild solution.
 
 # Release Build

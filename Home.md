@@ -7,7 +7,7 @@ Welcome to the Refactoring Essentials wiki!
 
 # Releases
 
-* [[Version 5.6, tbd|Release 5.6]]
+* [[Version 5.6, 12/22/2017|Release 5.6]]
 * [[Version 5.4, 10/14/2017|Release 5.4]]
 * [[Version 5.2, 03/29/2017|Release 5.2]]
 * [[Version 4.8, 02/19/2017|Release 4.8]]
